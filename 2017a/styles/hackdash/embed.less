@@ -1,0 +1,150 @@
+
+@import "./app";
+
+footer {
+  display: none;
+}
+
+.embedapp {
+
+  .page-ctn {
+
+    &.dashboard {
+      padding-top: 0;
+      padding-bottom: 0;
+
+      .header {
+        padding-top: 0;
+      }
+
+      .body {
+        .container {
+          margin-bottom: 0;
+        }
+      }
+
+      &.slider {
+
+        .body {
+          .container {
+            padding: 0;
+            min-height: 220px;
+
+            .entity.project {
+              height: 250px;
+            }
+          }
+        }
+
+        .slick-prev {
+
+        }
+
+        .slick-next {
+
+        }
+
+      }
+    }
+
+  }
+
+  .entity {
+
+    &.embed-project {
+      background-color: @color-whiteD;
+      text-decoration: none;
+      cursor: pointer;
+
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+
+      margin: 0;
+
+      &:hover {
+        text-decoration: none;
+      }
+
+      .progress {
+        position: relative;
+        height: 3%;
+
+        >div {
+          height: 100%;
+        }
+      }
+
+      .cover {
+        position: relative;
+        height: 48%;
+
+        .details {
+          height: 100%;
+          top: 0;
+
+          >div {
+            padding-top: 0;
+
+            h3 {
+              bottom: 0;
+            }
+          }
+        }
+      }
+
+      .description {
+        position: relative;
+        top: 0;
+        height: 32%;
+        width: 100%;
+        left: 0;
+        padding: 5px;
+        overflow: hidden;
+
+        background-color: @color-white;
+        color: @color-blackC;
+      }
+
+      .contributors {
+        position: relative;
+        bottom: 0;
+        background-color: @color-dashboard;
+      }
+
+      .action-bar {
+        padding: 5px;
+        position: relative;
+        display: block;
+
+        .fa.timer{
+          position: absolute;
+          left: 10px;
+        }
+      }
+    }
+
+  }
+}
+
+.dashboard {
+  .dash-details {
+    text-decoration: none;
+  }
+
+  .logo {
+    width: 40px;
+    height: 43px;
+    display: inline-block;
+    margin: 0;
+  }
+
+  .main-header {
+    .logo {
+      left: inherit;
+      right: 30px;
+    }
+  }
+}
