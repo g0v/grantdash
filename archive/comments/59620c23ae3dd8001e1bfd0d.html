@@ -1,0 +1,10 @@
+<div class="ac-wrap"><h3 class="ac-title">當年討論（2）</h3><p class="ac-note">以下為 discuss.grants.g0v.tw 的提案討論封存。<a href="https://discuss.grants.g0v.tw/t-416.html" target="_blank" rel="noopener">看完整討論串 ↗</a></p><article class="ac-post"><div><span class="ac-av" style="background:#1abc9c">B</span></div>
+<div class="ac-main"><div class="ac-head"><b>林雨蒼 <span class="ac-u">@billy3321</span></b> <span class="ac-date">2017-07-19 01:43</span></div>
+<div class="ac-body"><p>看起來這個系統會收集大量資訊，再透過即時查詢的方式了解趨勢。不過，因為資訊量大，現行的查詢系統似乎不敷使用。有什麼改善的方案嗎？</p></div></div></article><article class="ac-post"><div><span class="ac-av" style="background:#34495e">D</span></div>
+<div class="ac-main"><div class="ac-head"><b>張泰瑋(Chang Tai Wei) <span class="ac-u">@davidtnfsh</span></b> <span class="ac-date">2017-07-19 02:11</span></div>
+<div class="ac-body"><p>您好，我們每次透過爬蟲更新資料後<br>
+會先經過spark處理<br>
+並用<code>反向索引</code> 去儲存每個議題的相關文章<br>
+例如：index為 <code>同婚</code> ，後面儲存的value就會是所有跟 <code>同婚</code> 相關的文章<br>
+這樣可以讓查詢效率加快<br>
+希望有回答到您的問題</p></div></div></article></div>

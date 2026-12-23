@@ -1,0 +1,81 @@
+<div class="ac-wrap"><h3 class="ac-title">當年討論（13）</h3><p class="ac-note">以下為 discuss.grants.g0v.tw 的提案討論封存。<a href="https://discuss.grants.g0v.tw/t-30.html" target="_blank" rel="noopener">看完整討論串 ↗</a></p><article class="ac-post"><div><span class="ac-av" style="background:#2ecc71">C</span></div>
+<div class="ac-main"><div class="ac-head"><b>Rex Tsai <span class="ac-u">@chihchun</span></b> <span class="ac-date">2017-01-03 13:37</span></div>
+<div class="ac-body"><p>其中一種可能的應用是山區路況回報。</p>
+<p>目前登山社群倡議<a href="https://docs.google.com/presentation/d/1OJxVGjoWK7MHG5VUlAf7yhbQLBoMrEfL6a4YYeprw/edit#slide=id.g197ad49ec6_0_230" rel="nofollow noopener">登山步道開放資料格式標準化</a>中，透過 Common Alerting Protocol 整合災害示警公開資料平台上來自多個機關的空間資料警戒提示，可以涵蓋大部分公部門的示警資料。</p>
+<p>但是登山者需要一個民間開放平台可以回報路況，例如「此處有虎頭蜂窩」、「水源已經耗竭」、「路線崩塌」、「安全繩索損傷」等，這些為山友樂意分享資訊。</p>
+<p>資訊將會包含</p>
+<ol>
+<li>文字說明</li>
+<li>照片紀錄</li>
+<li>空間資料 (經緯度)</li>
+</ol>
+<p>同時也將會需要讓使用者可以用經緯度查詢到相關事件。</p>
+<p>或許此提案可以考慮相關 API 界面，供其他社群使用。</p></div></div></article><article class="ac-post"><div><span class="ac-av" style="background:#3498db">P</span></div>
+<div class="ac-main"><div class="ac-head"><b>Poga Po <span class="ac-u">@Poga_Po</span></b> <span class="ac-date">2017-01-03 19:45</span></div>
+<div class="ac-body"><p>完全同意這些需求，災害跟環境警示資訊的確是我的初衷之一。</p>
+<p>已經更新提案包含 data point 的 metadata（空間資料等），以及輸出 CAP 的功能。搜尋可以以外部系統界接 CAP Feed 的方式實做。</p>
+<p>也已把登山社群加入合作對象中，希望有機會合作 XD</p></div></div></article><article class="ac-post"><div><span class="ac-av" style="background:#e74c3c">Y</span></div>
+<div class="ac-main"><div class="ac-head"><b>YuTin Liu <span class="ac-u">@YuTin_Liu</span></b> <span class="ac-date">2017-01-08 14:12</span></div>
+<div class="ac-body"><p>這專案太酷了!!! 看來連 圖片儲存 都不是問題.<br>
+也就是說 任何人只要 依照某個步驟操作後, 就可以成為一個儲存端點.</p>
+<p>metadata 類似 <a href="http://json-schema.org/" rel="nofollow noopener">http://json-schema.org/</a> 嗎?</p></div></div></article><article class="ac-post"><div><span class="ac-av" style="background:#3498db">P</span></div>
+<div class="ac-main"><div class="ac-head"><b>Poga Po <span class="ac-u">@Poga_Po</span></b> <span class="ac-date">2017-01-08 15:01</span></div>
+<div class="ac-body"><p>metadata 應該會參考 json-schema、<a>schema.org</a> 或是 OKI 的 <a href="http://specs.frictionlessdata.io/data-packages/" rel="nofollow noopener">Data Packages</a> 等標準來設計，以能跟各種開放資料標準互相銜接為目標。</p></div></div></article><article class="ac-post"><div><span class="ac-av" style="background:#3498db">P</span></div>
+<div class="ac-main"><div class="ac-head"><b>Poga Po <span class="ac-u">@Poga_Po</span></b> <span class="ac-date">2017-01-10 18:14</span></div>
+<div class="ac-body"><p>補上了簡易投影片，希望能更清楚的說明這個基礎建設專案的目的。</p></div></div></article><article class="ac-post"><div><span class="ac-av" style="background:#34495e">C</span></div>
+<div class="ac-main"><div class="ac-head"><b>chihao <span class="ac-u">@chihaoyo</span></b> <span class="ac-date">2017-01-11 12:17</span></div>
+<div class="ac-body"><p>這個基礎建設太棒了！感覺國會的議事紀錄也能作為事件，用這個儲存。</p>
+<blockquote>
+<p>任何人都可發佈專屬的即時資料</p>
+</blockquote>
+<p>這個專案有想要處理資料正確性的驗證嗎？</p></div></div></article><article class="ac-post"><div><span class="ac-av" style="background:#3498db">P</span></div>
+<div class="ac-main"><div class="ac-head"><b>Poga Po <span class="ac-u">@Poga_Po</span></b> <span class="ac-date">2017-01-12 11:14</span></div>
+<div class="ac-body"><p>目前會提供發佈者的驗證：每個訊息都有 private key 簽章，可以驗證真的是由該發佈者所發出的。</p>
+<p>至於資料內容正確性的驗證，也許可以由其他系統彙整多個資料來源後，再來驗證資料內容是否正確？</p></div></div></article><article class="ac-post"><div><span class="ac-av" style="background:#16a085">S</span></div>
+<div class="ac-main"><div class="ac-head"><b>Silva Shih <span class="ac-u">@silvashih</span></b> <span class="ac-date">2017-01-21 04:43</span></div>
+<div class="ac-body"><p>不曉得規劃預算40萬元，打算如何運用和分配呢？</p></div></div></article><article class="ac-post"><div><span class="ac-av" style="background:#3498db">P</span></div>
+<div class="ac-main"><div class="ac-head"><b>Poga Po <span class="ac-u">@Poga_Po</span></b> <span class="ac-date">2017-01-21 12:08</span></div>
+<div class="ac-body"><p>已補上較詳細的規劃，感謝提醒 :smiley:</p>
+<blockquote>
+<ul>
+<li>每週平均 16 小時開發，共 384 小時。</li>
+<li>維持服務、伺服器管理：約每週 8 小時，共 192 小時。</li>
+<li>剩下時間皆可用於與其他社群協作、介接資料、線上溝通等：至少每週 8 小時，共 192 小時。</li>
+</ul>
+</blockquote>
+<blockquote>
+<p>需 40 萬元經費用於：</p>
+</blockquote>
+<blockquote>
+<ul>
+<li>設計：15 萬。介面，整體視覺，Logo… 等</li>
+<li>技術開發：20 萬。開發人力費用、伺服器、流量費用等。</li>
+<li>其他：5 萬。稅、交通、協作接洽雜支。</li>
+</ul>
+</blockquote></div></div></article><article class="ac-post"><div><span class="ac-av" style="background:#3498db">P</span></div>
+<div class="ac-main"><div class="ac-head"><b>Poga Po <span class="ac-u">@Poga_Po</span></b> <span class="ac-date">2017-01-31 18:33</span></div>
+<div class="ac-body"><p>總算把雜亂的投影片草稿整理過了，連結已經更新，投影片也開放任何人 comment。</p>
+<p>舊的草稿放在<a href="https://docs.google.com/presentation/d/1OzSa8b0XQ9D1zFHNtTL7SB3rzKK29gXMn2n66bGoOG4/edit?usp=sharing" rel="nofollow noopener">此</a> ，有需要還是可以參考～ :slight_smile:</p></div></div></article><article class="ac-post"><div><span class="ac-av" style="background:#3498db">1</span></div>
+<div class="ac-main"><div class="ac-head"><b>Tony Lin <span class="ac-u">@111</span></b> <span class="ac-date">2017-02-06 07:54</span></div>
+<div class="ac-body"><p>@Poga_Po 大大您好，我是<a href="https://grants.g0v.tw/projects/587c60722aee66001e902867" rel="nofollow noopener">政府資訊獵犬</a>的提案人，想在這兒請教以下問題：</p>
+<ol>
+<li>請問貴專案有要做資料格式的相關定義嗎? 還是是著重於建立大眾都能上傳資料的平台?</li>
+<li>貴平台有在蒐集空汙等即時資訊，想請問是否能與您共用資料的部分(供敝計畫中Bot的搜尋來源)?</li>
+</ol>
+<p>謝謝您提出這個好專案。</p></div></div></article><article class="ac-post"><div><span class="ac-av" style="background:#3498db">P</span></div>
+<div class="ac-main"><div class="ac-head"><b>Poga Po <span class="ac-u">@Poga_Po</span></b> <span class="ac-date">2017-02-06 12:05</span></div>
+<div class="ac-body"><p>hi  @111,</p>
+<ol>
+<li>
+<p>系統核心會專注在最原始的 time series 資料格式（時間、key-value pairs、payload）的儲存。有特別需要的資料格式嗎？可以一起研究如何從原始資料自動輸出 :smiley:</p>
+</li>
+<li>
+<p>當然可以！所有檔案庫中的資訊都會有公開 API 讓其他系統整合這些即時資訊，所以各種利用方式都很歡迎～</p>
+</li>
+</ol></div></div></article><article class="ac-post"><div><span class="ac-av" style="background:#3498db">1</span></div>
+<div class="ac-main"><div class="ac-head"><b>Tony Lin <span class="ac-u">@111</span></b> <span class="ac-date">2017-02-06 15:23</span></div>
+<div class="ac-body"><p>@Poga_Po 謝謝您<br>
+因為我們是要結合資料搜尋、自動回應，所以會在資料庫裡面需要插入各式各樣的分類標籤。<br>
+但是因為您會提供API，取用就十分方便，即時資訊查詢部分期待與您合作，以求省下重複作業的時間浪費。<br>
+若有幸能一起獲選，或後續能一起合作，希望能把整理的資料都弄成美麗的格式，方便後人使用:wink:<br>
+(我們也會做自動整理資料也XD，有機會跟您多學學:slight_smile:)</p></div></div></article></div>

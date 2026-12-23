@@ -1,0 +1,66 @@
+<div class="ac-wrap"><h3 class="ac-title">當年討論（7）</h3><p class="ac-note">以下為 discuss.grants.g0v.tw 的提案討論封存。<a href="https://discuss.grants.g0v.tw/t-708.html" target="_blank" rel="noopener">看完整討論串 ↗</a></p><article class="ac-post"><div><span class="ac-av" style="background:#e74c3c">Y</span></div>
+<div class="ac-main"><div class="ac-head"><b>YuTin Liu <span class="ac-u">@YuTin_Liu</span></b> <span class="ac-date">2018-01-21 15:17</span></div>
+<div class="ac-body"><p>:man_astronaut: :heart_eyes: 日本時代地址 &lt;-&gt; 現代地號 似乎是一個非常實用的工具。</p>
+<p>這工具只有地圖的呈現方式嗎？是否有簡易的轉換介面，如下：<br>
+<a href="https://www.post.gov.tw/post/internet/SearchZone/index.jsp?ID=130112" class="onebox" target="_blank" rel="nofollow noopener">https://www.post.gov.tw/post/internet/SearchZone/index.jsp?ID=130112</a><br>
+<a href="https://translate.google.com.tw/?hl=zh-TW" class="onebox" target="_blank" rel="nofollow noopener">https://translate.google.com.tw/?hl=zh-TW</a></p>
+<p>又或者是否有 javascript package 方便讓其他開發者引用呢？</p>
+<p>另有個部分想要請教一下，專案的考量：<br>
+日治地址 -&gt; 現代地號轉換器 =&gt; 理解<br>
+日治地址 -&gt; GPS座標轉換器 =&gt; 理解<br>
+現代地號 -&gt; GPS座標轉換器 &lt;= 目前沒有類似的工具？又或者此專案有使用的必要性？</p>
+<p>除了 GoogleMap 外，是否有考慮過 Mapbox OpenStreetMap 相對 open 的 map ？</p>
+<p>Thanks.</p></div></div></article><article class="ac-post"><div><span class="ac-av" style="background:#16a085">P</span></div>
+<div class="ac-main"><div class="ac-head"><b>Prince Wang <span class="ac-u">@prince</span></b> <span class="ac-date">2018-01-21 17:15</span></div>
+<div class="ac-body"><p>感謝提問～</p>
+<p>目前規劃的三個模組<br>
+1.日治地址-&gt;現代地號轉換器<br>
+2.現代地號-&gt;GPS座標轉換器<br>
+3.日治地址-&gt;GPS座標轉換器 (其實就是1+2，也是最終的目的，有了GPS座標就能在地圖上呈現)</p>
+<p>1和2官方有現成的，1的部份叫「新舊地建號轉換」，由各縣市自行管轄(名稱可能不一)，有些有opendata、有些有提供網頁給你轉換。但所謂的舊地建號並不直接等同日本時代地番號，要略作轉換(需文史知識介入)<br>
+2.的部份官方呈現的網站叫「地籍圖資網路便民系統」，可以給「現代的地號」查得GPS座標<br>
+但不管1或2，設計都是要人直接去操作，很難直接用程式來引用。本案就是想解決這樣的問題，並搭配動員人力來把日本時代留存的各種地址資訊建檔加以應用。<br>
+當然若開發完成，會開放api給需要的人來call，也會開放簡易查詢介面。</p>
+<p>暫訂採用Google map只是之前已有開發相關ap的經驗，若OpenStreetMap也可利用最好。在這案子中採用哪一種地圖平台並非最關鍵的部份，最關鍵的是官方建地號相關資料的處理、以及日本時代地址資訊的建置。</p></div></div></article><article class="ac-post"><div><span class="ac-av" style="background:#e67e22">C</span></div>
+<div class="ac-main"><div class="ac-head"><b>cheweiliu <span class="ac-u">@classicdesign053</span></b> <span class="ac-date">2018-01-23 15:56</span></div>
+<div class="ac-body"><p>NY Building Inspector<br>
+<aside class="onebox whitelistedgeneric">
+  <header class="source">
+      <a href="http://buildinginspector.nypl.org/" target="_blank" rel="nofollow noopener">buildinginspector.nypl.org</a>
+  </header>
+  <article class="onebox-body">
+    <img src="http://buildinginspector.nypl.org/assets/card-0819e9c1a620e21fb57ef5352b0053ab.jpg" class="thumbnail" width="" height="">
+
+<h3><a href="http://buildinginspector.nypl.org/" target="_blank" rel="nofollow noopener">Building Inspector - Kill Time. Make History.</a></h3>
+
+<p>Help unlock New York City's past by identifying buildings and other details on beautiful old maps.</p>
+
+
+  </article>
+  <div class="onebox-metadata">
+    
+    
+  </div>
+  <div style="clear: both"></div>
+</aside>
+</p>
+<p>堡圖數化構想<br>
+<a href="https://g0v.hackpad.tw/JiiX9ImyZJ8" class="onebox" target="_blank" rel="nofollow noopener">https://g0v.hackpad.tw/JiiX9ImyZJ8</a></p></div></div></article><article class="ac-post"><div><span class="ac-av" style="background:#16a085">K</span></div>
+<div class="ac-main"><div class="ac-head"><b>&quot;freedom&quot; Koan-Sin Tan <span class="ac-u">@koansin.tan</span></b> <span class="ac-date">2018-01-23 16:16</span></div>
+<div class="ac-body"><p>提案中有提到地址, 二戰後不少地方的地址都有過變化, 因為連街道名稱都會變, 以台南市為例, 博愛路變北門路, 我開始唸台南一中的時候地址是四維街一號, 後來變民族路一段一號, 這有資料可以處理嗎? 我的問題是, 如果放進地址, 那時間軸不是只有日治和二戰後兩段, 不知是不是在處理範圍。</p></div></div></article><article class="ac-post"><div><span class="ac-av" style="background:#16a085">P</span></div>
+<div class="ac-main"><div class="ac-head"><b>Prince Wang <span class="ac-u">@prince</span></b> <span class="ac-date">2018-01-24 13:52</span></div>
+<div class="ac-body"><p>地號和地址是不一樣的東西。<br>
+戰後原始的地號源自於日本時代的地番號(當時的地址)，之後有改過(所以需要新舊轉換)。<br>
+至於二戰後地址的變化，目前內政部僅有1998年8月1日後的資料，臺南一中地址由四維街一號變民族路應該是1990左右(印象中是我入學左右的事，是的我也是一中校友)，目前似沒有簡單的方法可以查得。<br>
+在有限資源下，本計畫先專注在處理日本時代地址資訊，但資料結構上會保留擴充的彈性。</p></div></div></article><article class="ac-post"><div><span class="ac-av" style="background:#16a085">S</span></div>
+<div class="ac-main"><div class="ac-head"><b>林立哲 <span class="ac-u">@ssweetcoww</span></b> <span class="ac-date">2018-01-26 05:22</span></div>
+<div class="ac-body"><p>日本時代的地址和地籍資料是否有差異?</p>
+<p>目前日本時代的地址或是地籍政府或是任何單位有完整或是部分的資料庫嗎?</p>
+<p>目前各地方政府的新舊地號轉換應該只能轉土地總登記之後的資料吧? 有回朔到日本時代的資料嗎? 如果沒有的話，最困難的反而應該是日本時代的地籍和土地總登記的地籍之間關係的建立吧?</p></div></div></article><article class="ac-post"><div><span class="ac-av" style="background:#e74c3c">B</span></div>
+<div class="ac-main"><div class="ac-head"><b>Bess Lee <span class="ac-u">@bess</span></b> <span class="ac-date">2018-01-29 10:51</span></div>
+<div class="ac-body"><p>您好，今天 23:59 將關閉修改提案功能，請注意資料是否齊全，以利後續評選流程：</p>
+<ol>
+<li>請更新您的個人資料與履歷，讓評審更了解您的背景：<a href="https://grants.g0v.tw/users/profile">https://grants.g0v.tw/users/profile</a>
+</li>
+<li>建議補充過去執行過的相關專案或開源專案連結，並請自行確認連結是有效的（點進去不會看到 404）。</li>
+</ol></div></div></article></div>

@@ -1,0 +1,21 @@
+<div class="ac-wrap"><h3 class="ac-title">當年討論（4）</h3><p class="ac-note">以下為 discuss.grants.g0v.tw 的提案討論封存。<a href="https://discuss.grants.g0v.tw/t-699.html" target="_blank" rel="noopener">看完整討論串 ↗</a></p><article class="ac-post"><div><span class="ac-av" style="background:#2ecc71">C</span></div>
+<div class="ac-main"><div class="ac-head"><b>Rex Tsai <span class="ac-u">@chihchun</span></b> <span class="ac-date">2018-01-22 08:26</span></div>
+<div class="ac-body"><p>若是玉山、雪霸等知名百岳都已經是大眾路線，幾乎都是樣板行程，路線規劃最多是增添一兩天的狀態。不妨考慮利用現有 OpenStreetMap 路線資料庫加上 Open Source routing engine 來做路線規劃[1]，並可協助調整 OpenStreetMap 中百岳路線標籤 (OSM Tags) 與路線選擇優先權重。</p>
+<p>[1] 以 OpenStreetMap 圖資 規劃登山行程, 以 OpenRouteService 為例子 - <a href="https://www.youtube.com/watch?v=balReGUp9gY" rel="nofollow noopener">https://www.youtube.com/watch?v=balReGUp9gY</a></p></div></div></article><article class="ac-post"><div><span class="ac-av" style="background:#3498db">J</span></div>
+<div class="ac-main"><div class="ac-head"><b>Tsung Yeh Lee <span class="ac-u">@joshuayes</span></b> <span class="ac-date">2018-01-22 16:55</span></div>
+<div class="ac-body"><p>嗯嗯，OpenRouteService 這樣的 routing engine 確實是滿好用的，但好不好或說該如何利用他製作出一個可以 collaborate 的工具我還要再想想看。另外還有一點是，目前的方向暫時是想傾向於，做一個好調整的樣板行程，多過於做一個具彈性的路線規劃的工具這樣，因為後者比較傾向提供領隊或主揪一個更好用的工具，而前者則是希望能讓帶隊者更容易地帶著隊員一起使用這樣，算是有一點想要 target 在不同的 user 身上。</p>
+<p>謝謝你的建議！</p></div></div></article><article class="ac-post"><div><span class="ac-av" style="background:#16a085">K</span></div>
+<div class="ac-main"><div class="ac-head"><b>&quot;freedom&quot; Koan-Sin Tan <span class="ac-u">@koansin.tan</span></b> <span class="ac-date">2018-01-24 12:47</span></div>
+<div class="ac-body"><ol>
+<li>延續 @chihchun 之前的建議, 是否可以考慮將利用現有資源將大眾路線優先建立樣板行程</li>
+<li>目前網站雛形上似乎還沒有協作的功能, 不知對於協作功能如何實現能否更進一步說明?</li>
+</ol></div></div></article><article class="ac-post"><div><span class="ac-av" style="background:#3498db">J</span></div>
+<div class="ac-main"><div class="ac-head"><b>Tsung Yeh Lee <span class="ac-u">@joshuayes</span></b> <span class="ac-date">2018-01-27 21:13</span></div>
+<div class="ac-body"><ol>
+<li>
+<p>嗯嗯，關於利用現有資源建立大眾路線的樣板行程這點，我有在 “請說明你如何讓目標用戶知道這個服務並完成其第一次使用，以及在他有需求時願意再來用這個服務？” 裡寫到相關的計劃 “製作常見登山行程範本計畫，並做好 SEO（搜尋引擎最佳化），透過搜尋引擎吸引對該行程有興趣的網友到網站上試用。”，而在利用現有資源這點上預計是會使用 OSM 和各政府機關提供的登山資訊。我會再把這部分詳細點地補充進提案的 “你預計用什麼方式解決此問題？” 部分，這樣提案應該會比較完整，謝謝！</p>
+</li>
+<li>
+<p>是的，網站上目前還沒有協作功能，而在這次計劃裡預計實作出的協作功能有 1) 新增、刪除隊員 2) 可共同調整行程中的地點、時間，這兩個部分，實作方法目前還在考慮要使用 Google 的 Firebase 還是在現有的 Backend 上加上 <a href="http://Socket.IO" rel="nofollow noopener">Socket.IO</a> 這樣。</p>
+</li>
+</ol></div></div></article></div>

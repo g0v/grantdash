@@ -1,0 +1,21 @@
+<div class="ac-wrap"><h3 class="ac-title">當年討論（4）</h3><p class="ac-note">以下為 discuss.grants.g0v.tw 的提案討論封存。<a href="https://discuss.grants.g0v.tw/t-660.html" target="_blank" rel="noopener">看完整討論串 ↗</a></p><article class="ac-post"><div><span class="ac-av" style="background:#34495e">H</span></div>
+<div class="ac-main"><div class="ac-head"><b>Hsin-chan Chien <span class="ac-u">@hcchien</span></b> <span class="ac-date">2018-01-22 14:11</span></div>
+<div class="ac-body"><p>不確定目前會議記錄的 PDF 內容，但要如何確保 PDF -&gt; txt 的完全自動化呢？</p></div></div></article><article class="ac-post"><div><span class="ac-av" style="background:#2ecc71">M</span></div>
+<div class="ac-main"><div class="ac-head"><b>Richard Hsieh <span class="ac-u">@monaludao</span></b> <span class="ac-date">2018-01-22 19:42</span></div>
+<div class="ac-body"><p>謝謝 @hcchien 的提問，</p>
+<p>這個專案是以 php 開發，因此可以利用虛擬主機 cpanel 中排程功能，讓程式自動運行，目前的設定是每天一次，如果要密集輸入新資料時，可以調整設定提高運行頻率。如果未來必須加入其他程式語言時，會再另外思考怎麼納入現有的自動排程中。</p>
+<p>至於程式演算的細節，說明如下：</p>
+<ul>
+<li>pdf -&gt; txt 部分，是利用開源的套件 smalot/pdfparser 處理</li>
+<li>至於 txt -&gt; json 部分，由於會議紀錄的段落大多是類似的，所以目前是由程式找出段落的標題 (給定對應的 key)，再將該段落內容存入 value 中</li>
+<li>最後再依 json 中的 key，insert/update 至 MySQL 的對應欄位中</li>
+</ul>
+<p>希望以上回答有回應到你的問題，相關說明也會修改至提案表或是說明簡報中。</p></div></div></article><article class="ac-post"><div><span class="ac-av" style="background:#1abc9c">B</span></div>
+<div class="ac-main"><div class="ac-head"><b>林雨蒼 <span class="ac-u">@billy3321</span></b> <span class="ac-date">2018-01-26 05:12</span></div>
+<div class="ac-body"><p>請問是否有考慮把輸出的會議記錄匯入至<a href="http://sayit.mysociety.org/" rel="nofollow noopener">sayit</a>呢？</p>
+<p>另外，會議記錄以外，會議還會有許多附件，請問這些會議資料也會收錄嗎？</p></div></div></article><article class="ac-post"><div><span class="ac-av" style="background:#2ecc71">M</span></div>
+<div class="ac-main"><div class="ac-head"><b>Richard Hsieh <span class="ac-u">@monaludao</span></b> <span class="ac-date">2018-01-26 10:36</span></div>
+<div class="ac-body"><p>感謝 @billy3321 的提問，</p>
+<p>先前在某次大松時 @clkao 也有提過相同的建議，所以有去研究一下 <a href="http://sayit.mysociety.org/" rel="nofollow noopener">sayit</a>。不過就我的理解，它是用來存放「<strong>發言</strong>」的文字抄本，所以每句話會有對應的發言人、發言時間、發言順序。</p>
+<p>但目前的都委會會議紀錄，幾乎是以「<strong>總結重點</strong>」的方式紀錄，<strong>不會將在場的委員所有發言都記錄下來，而是條列式的把決議寫下</strong>。唯一例外的是台北市都市計畫委員會，從這屆委會員開始，會將各委員的發言摘要下來，列入會議記錄中，可以看這個例子：<a href="http://commission.urbancode.tw/minutes/TPE-O-682-1/cases/0R5AY4" rel="nofollow noopener">北門三井倉庫用地變更案的會議紀錄</a>，目前是在 MySQL 中新增一個欄位來儲存，這個部分的確可以思考是不是把內容倒入 sayit 之中。但目前我想先以把全國的會議紀錄處理好為目標，所以將之列入 [ <strong>計畫結束後未來可能進一步的發展？</strong> ] 這個項目。</p>
+<p>對於附件的建議，初步搜尋下來，在一些有提供會議資料的縣市（如<a href="http://www.tupc.gov.taipei/lp.asp?ctNode=81111&amp;CtUnit=43284&amp;BaseDSD=132&amp;mp=120021" rel="nofollow noopener">臺北市</a>），可以在各審議案的頁面提供相關的連結，預計以臺北市先試作 [ <strong>列入期中目標</strong> ]，未來再慢慢將其他縣市的資源串進來。</p></div></div></article></div>

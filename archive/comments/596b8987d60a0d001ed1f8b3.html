@@ -1,0 +1,34 @@
+<div class="ac-wrap"><h3 class="ac-title">當年討論（6）</h3><p class="ac-note">以下為 discuss.grants.g0v.tw 的提案討論封存。<a href="https://discuss.grants.g0v.tw/t-484.html" target="_blank" rel="noopener">看完整討論串 ↗</a></p><article class="ac-post"><div><span class="ac-av" style="background:#e74c3c">H</span></div>
+<div class="ac-main"><div class="ac-head"><b>Hsin Hsiao <span class="ac-u">@Hsiao-a</span></b> <span class="ac-date">2017-07-17 15:09</span></div>
+<div class="ac-body"><p>很有趣的想法！ 想請你多分享一下你目標中的演算法會怎樣篩選新聞呢？</p></div></div></article><article class="ac-post"><div><span class="ac-av" style="background:#9b59b6">D</span></div>
+<div class="ac-main"><div class="ac-head"><b>葉于瑞 <span class="ac-u">@doggyeh0622</span></b> <span class="ac-date">2017-07-18 15:36</span></div>
+<div class="ac-body"><p>謝謝你的提問！目前新聞來源最直接的有兩種</p>
+<ol>
+<li>
+<p>Facebook<br>
+使用這個連結可以直接在FB上搜尋跟台灣有關的新聞，把taiwan換成其他字就可以搜其他新聞，這樣就可直接取得 發佈時間 跟 分享次數，請參考下圖。<br>
+<a href="https://www.facebook.com/search/str/taiwan/links-keyword/stories-news-pivot" rel="nofollow noopener">https://www.facebook.com/search/str/taiwan/links-keyword/stories-news-pivot</a><br>
+<img src="https://discuss.grants.g0v.tw/uploads/default/original/1X/5b15f7a710c01e2eac2de8ea75fbee777c1b1e11.png" width="465" height="500"></p>
+</li>
+<li>
+<p>Google Search<br>
+為了避免來源過於集中，也會使用Google Search，只搜尋News並filter時間，至於文章的重要性，有工具可以偵測每個連結在整個網路上出現幾次。</p>
+</li>
+</ol>
+<p>此專案的第一步會先以文章的熱門程度來做為評分的依據，隨著我們分析爬回來的資料，會再研究如何調整算法，因為有可能某篇冷門新聞也是很重要的，要實際看到數據之後再調整評分的依據。</p>
+<p>另外我們搜集到的新聞會先用Natural Language Processing library 來算文章的相似程度，同樣主題的文章只選一篇，以避免我們選到兩篇幾乎一樣的新聞。這其實會衍生出另一個有趣的想法，對於一個熱門主題，我們可以從各大媒體(ex: CNN, BBC, NewsAsia, …)各選一篇來比較，看各方的論調是否一致，但這功能不會在第一階段釋出。</p>
+<p>還請多提供意見，有討論才能激發更多想法，謝謝！</p></div></div></article><article class="ac-post"><div><span class="ac-av" style="background:#e74c3c">Y</span></div>
+<div class="ac-main"><div class="ac-head"><b>YuTin Liu <span class="ac-u">@YuTin_Liu</span></b> <span class="ac-date">2017-07-21 02:28</span></div>
+<div class="ac-body"><p>很酷的 任務！<br>
+從需求「台灣媒體把事件描述成值得慶祝，國際地位上升，然而國際媒體很明顯地就說川普只是在消費台灣，作為與大陸談判的籌碼」來看，<br>
+似乎最需要的是「語意分析」，分析出新聞文章是 正方 / 正反 意見，或者說 A 看法有幾篇， B 看法有幾篇… 等，關於此技術類似「同樣主題的文章只選一篇」，是否可以簡單描述一下，預計如何實踐？</p></div></div></article><article class="ac-post"><div><span class="ac-av" style="background:#9b59b6">D</span></div>
+<div class="ac-main"><div class="ac-head"><b>葉于瑞 <span class="ac-u">@doggyeh0622</span></b> <span class="ac-date">2017-07-22 08:35</span></div>
+<div class="ac-body"><p>好問題！</p>
+<p>先從「同樣主題的文章只選一篇」開始，算文章相似度會用 <a href="http://radimrehurek.com/gensim/index.html" rel="nofollow noopener">gensim</a>，它是非常好用的topic modeling library，把一堆文章丟給它之後，可以建立一個文集，接著看哪些詞重複出現在哪幾篇文章，就可以計算出每篇文章的相似程度。這<a href="https://www.oreilly.com/learning/how-do-i-compare-document-similarity-using-python" rel="nofollow noopener">網頁</a>有簡單的demo跟sample code，能非常快瞭解它的基本原理。</p>
+<p>「語意分析」你說的沒錯，主要是先看正方/反方意見，<a href="https://www.ibm.com/watson/developercloud/alchemy-language/api/v1/?python#sentiment" rel="nofollow noopener">這邊</a>有文章sentiment分析的例子，能看出是positive/negative，<a href="https://www.ibm.com/watson/developercloud/alchemy-language/api/v1/?python#emotion_analysis" rel="nofollow noopener">這個</a>則是emotion analysis。至於要做到A看法幾篇、B看法幾篇，若我們搜集到大量同主體的文章但正反、情緒不同時，就有需要特別針對這事件分析，目前看來這部份多少會需要人腦介入，主要是先用機器幫我們分析過濾大量的文章，這細節我們會在實作過程中不斷改進。<br>
+當然如果來源是Facebook的話，表情按讚(笑臉、生氣、愛心…)也可以成為依據之一。</p>
+<p>希望有回答到你的問題，謝謝！</p></div></div></article><article class="ac-post"><div><span class="ac-av" style="background:#1abc9c">B</span></div>
+<div class="ac-main"><div class="ac-head"><b>林雨蒼 <span class="ac-u">@billy3321</span></b> <span class="ac-date">2017-07-25 10:17</span></div>
+<div class="ac-body"><p>目前有一個「<a href="https://sentinel.tw/" rel="nofollow noopener">台灣守望</a>」的網站，有在撰寫對台灣的評論，並以英文對世界公開。我想了解一下，案主如何看這個網站呢？以及，篩選新聞報導的標準？是否會收錄好的評論？</p></div></div></article><article class="ac-post"><div><span class="ac-av" style="background:#9b59b6">D</span></div>
+<div class="ac-main"><div class="ac-head"><b>葉于瑞 <span class="ac-u">@doggyeh0622</span></b> <span class="ac-date">2017-07-26 16:04</span></div>
+<div class="ac-body"><p>感謝你的提問！看過這網誌以後發現上面的確有許多好文，然而這專案的初衷在於引進外面各界的看法，閱讀此網誌的同時還是感受到以台灣為中心在撰寫文章，因此在專案初期還是先排除此類網誌，會再根據文章篩選情況做調整。</p></div></div></article></div>

@@ -1,0 +1,23 @@
+<div class="ac-wrap"><h3 class="ac-title">當年討論（7）</h3><p class="ac-note">以下為 discuss.grants.g0v.tw 的提案討論封存。<a href="https://discuss.grants.g0v.tw/t-221.html" target="_blank" rel="noopener">看完整討論串 ↗</a></p><article class="ac-post"><div><span class="ac-av" style="background:#34495e">Y</span></div>
+<div class="ac-main"><div class="ac-head"><b>Yeh-Yung Chang <span class="ac-u">@yyc1217</span></b> <span class="ac-date">2017-01-29 19:05</span></div>
+<div class="ac-body"><p>中央大學計中有提供課程的API可直接抓課程資料<br>
+<a href="http://ncu-cc.github.io/" class="onebox" target="_blank" rel="nofollow noopener">http://ncu-cc.github.io/</a></p></div></div></article><article class="ac-post"><div><span class="ac-av" style="background:#16a085">J</span></div>
+<div class="ac-main"><div class="ac-head"><b>顏子祺 <span class="ac-u">@junipertcy</span></b> <span class="ac-date">2017-01-30 13:32</span></div>
+<div class="ac-body"><p>Wow, 謝謝! 我們覺得很棒。我們會參考它的 API 設計，也許也微調我們的 proposal.  :slight_smile:</p></div></div></article><article class="ac-post"><div><span class="ac-av" style="background:#16a085">J</span></div>
+<div class="ac-main"><div class="ac-head"><b>顏子祺 <span class="ac-u">@junipertcy</span></b> <span class="ac-date">2017-02-04 17:17</span></div>
+<div class="ac-body"><p>不曉得大家對這個專案有什麼評價呢？希望能聽聽提案追問團或是大家的評論與建議？謝謝. :runner:</p></div></div></article><article class="ac-post"><div><span class="ac-av" style="background:#34495e">Y</span></div>
+<div class="ac-main"><div class="ac-head"><b>Ly Cheng <span class="ac-u">@yhsiang</span></b> <span class="ac-date">2017-02-05 17:24</span></div>
+<div class="ac-body"><p>請問這幾間學校是怎麼篩選出來的？根據不同的領域，學校的擅長可能不一樣，例如醫學類就不在考慮範圍？<br>
+系所也會有課程地圖，是不是也可以幫助建立關聯。<br>
+最後是有沒有估算過要處理的數據量？<br>
+建議先把範圍拉到兩個領域來試試看，將資料拉下來，能夠建立網路之後，其實有蠻多 Social Network Analysis 的工具和算法可以使用。</p></div></div></article><article class="ac-post"><div><span class="ac-av" style="background:#16a085">J</span></div>
+<div class="ac-main"><div class="ac-head"><b>顏子祺 <span class="ac-u">@junipertcy</span></b> <span class="ac-date">2017-02-08 19:33</span></div>
+<div class="ac-body"><p>（很抱歉晚了三天才回 :worried:）</p>
+<p>首先，該計畫的目的是要整合各大學的課程數據，並提供 API 發布給大眾。我們計畫提供一些整合數據，但不會設計演算法。理想的情況是，我們的數據可以直接讓研究者或工程師開發 (Social) Network Analysis 的工具和算法。</p>
+<p>這五間學校沒有經過篩選，是直接取用台灣較著名的幾間學校。@yyc1217 建議了中央大學的接口，因為能方便提供數據，我們應會採用。我們不在乎各學校的擅長，醫學系也包括在內。另，各系所的課程地圖，可以幫助建立關聯，我們會參考。所有的關聯都會標註來源（edge annotations）。</p>
+<p>數據的總量：以台大為例，一學年共開有約 20000 門課程（資料：<a href="http://acct2015.cc.ntu.edu.tw/" rel="nofollow noopener">台灣大學統計年報</a>），我們希望每門課可以和至少 10 個關鍵詞建立關聯，這樣有兩個好處：(1) 數據較完整; (2) 較能觀察到細微的網絡結構。同樣的工作，在不同學校做，數據量是可觀的。此工作中，我們不計畫將更多學校的數據納入。更好的方法是直接和學校對接，而非用爬蟲。因此，系統未來應允許設計接口讓學校主動匯入課程。</p>
+<p>謝謝你最後的建議，我們會在同一學校裡，選兩個學系，初步建立一張課程地圖。如果我們有機會進入初選，可以讓大家看到可行性。:blush:</p></div></div></article><article class="ac-post"><div><span class="ac-av" style="background:#16a085">K</span></div>
+<div class="ac-main"><div class="ac-head"><b>&quot;freedom&quot; Koan-Sin Tan <span class="ac-u">@koansin.tan</span></b> <span class="ac-date">2017-02-09 13:02</span></div>
+<div class="ac-body"><p>我有個蠢問題, 大學既然有心提供開放課程, 應該有管道可以他們直接提供內容, 而不必自己用爬蟲才是</p></div></div></article><article class="ac-post"><div><span class="ac-av" style="background:#16a085">J</span></div>
+<div class="ac-main"><div class="ac-head"><b>顏子祺 <span class="ac-u">@junipertcy</span></b> <span class="ac-date">2017-02-10 10:48</span></div>
+<div class="ac-body"><p>同意. 爬蟲不是最好的方法，但是是一定可用的方法，所以我們只在提案裡提到爬蟲.</p></div></div></article></div>

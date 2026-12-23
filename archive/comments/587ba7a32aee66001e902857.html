@@ -1,0 +1,53 @@
+<div class="ac-wrap"><h3 class="ac-title">當年討論（12）</h3><p class="ac-note">以下為 discuss.grants.g0v.tw 的提案討論封存。<a href="https://discuss.grants.g0v.tw/t-128.html" target="_blank" rel="noopener">看完整討論串 ↗</a></p><article class="ac-post"><div><span class="ac-av" style="background:#3498db">1</span></div>
+<div class="ac-main"><div class="ac-head"><b>Tony Lin <span class="ac-u">@111</span></b> <span class="ac-date">2017-01-16 16:38</span></div>
+<div class="ac-body"><p>感覺很特別之前在也有看過LoRa的新聞<br>
+不過有以下幾點想問:</p>
+<ol>
+<li>環境偵測器裝在車子外，開車的時候測量會準嗎?</li>
+<li>環境異常緊急預警是什麼?</li>
+<li>電力夠嗎?怎麼供電?</li>
+</ol>
+<p>謝謝</p></div></div></article><article class="ac-post"><div><span class="ac-av" style="background:#34495e">L</span></div>
+<div class="ac-main"><div class="ac-head"><b>Leon <span class="ac-u">@LionRoar</span></b> <span class="ac-date">2017-01-16 18:11</span></div>
+<div class="ac-body"><p>@111<br>
+謝謝您的指教</p>
+<ol>
+<li>基本上實測過，時速40KM時準確度仍然很高，且我們在環境資訊收集時，會順便偵測移動情況，進而用演算法下去優化偵測結果(或是很簡單的在&lt;30KM/H時進行判斷也是可行的方法之一)；</li>
+<li>比如說我們的元件會偵測甲烷，若某路上甲烷值異常升高，或可預警天然氣管路有外洩之情形。</li>
+<li>LoRa是一個較省電的物聯網通訊方式，因此整體耗電量預估起來不高，可用車載電源、太陽能、電池等都可以，靈活度較高。</li>
+</ol></div></div></article><article class="ac-post"><div><span class="ac-av" style="background:#e74c3c">C</span></div>
+<div class="ac-main"><div class="ac-head"><b>@clkao</b> <span class="ac-date">2017-02-02 03:41</span></div>
+<div class="ac-body"><p>@LionRoar 您好，由於您註冊的 email 退信，請見私訊修改，謝謝！</p></div></div></article><article class="ac-post"><div><span class="ac-av" style="background:#34495e">L</span></div>
+<div class="ac-main"><div class="ac-head"><b>Leon <span class="ac-u">@LionRoar</span></b> <span class="ac-date">2017-02-04 15:21</span></div>
+<div class="ac-body"><p>@clkao 謝謝您，已經改正了，多了個tw</p></div></div></article><article class="ac-post"><div><span class="ac-av" style="background:#3498db">A</span></div>
+<div class="ac-main"><div class="ac-head"><b>小班 <span class="ac-u">@ael</span></b> <span class="ac-date">2017-02-07 06:34</span></div>
+<div class="ac-body"><p>@LionRoar ，您好，您的過去相關計畫連結只會導到 Google，也許你會希望可以再確認一下。</p></div></div></article><article class="ac-post"><div><span class="ac-av" style="background:#34495e">L</span></div>
+<div class="ac-main"><div class="ac-head"><b>Leon <span class="ac-u">@LionRoar</span></b> <span class="ac-date">2017-02-07 10:34</span></div>
+<div class="ac-body"><p>@ael 後來覺得那個不算什麼經驗，只是跟人一起曾經要投的計畫，沒有線上成品，所以就不打算列出來貽笑大方了</p></div></div></article><article class="ac-post"><div><span class="ac-av" style="background:#34495e">Y</span></div>
+<div class="ac-main"><div class="ac-head"><b>Ly Cheng <span class="ac-u">@yhsiang</span></b> <span class="ac-date">2017-02-09 16:46</span></div>
+<div class="ac-body"><p>很不錯的專案喔，請問一下會需要開模之類的費用嗎？或者會應用 3D 列印來製作外殼之類的？<br>
+另外，硬體設計到網頁設計都是你一個人完成嗎？還是有團隊？</p></div></div></article><article class="ac-post"><div><span class="ac-av" style="background:#34495e">L</span></div>
+<div class="ac-main"><div class="ac-head"><b>Leon <span class="ac-u">@LionRoar</span></b> <span class="ac-date">2017-02-10 01:44</span></div>
+<div class="ac-body"><p>@yhsiang一開始會用3D列印，一起做的人有我跟交大同學，也會請教教授。<br>
+細節有補在內文了:)</p></div></div></article><article class="ac-post"><div><span class="ac-av" style="background:#16a085">K</span></div>
+<div class="ac-main"><div class="ac-head"><b>&quot;freedom&quot; Koan-Sin Tan <span class="ac-u">@koansin.tan</span></b> <span class="ac-date">2017-02-10 13:55</span></div>
+<div class="ac-body"><p>請問貴團隊有懂網路的人嗎, 就我的理解, LoRa 的 network topology 基本上就是 star, 而提案中說到要做成 fully connect mesh, 這聽起來是大工程!</p></div></div></article><article class="ac-post"><div><span class="ac-av" style="background:#34495e">L</span></div>
+<div class="ac-main"><div class="ac-head"><b>Leon <span class="ac-u">@LionRoar</span></b> <span class="ac-date">2017-02-10 18:48</span></div>
+<div class="ac-body"><p>@koansin.tan<br>
+star是LoRaWAN，<br>
+LoRa模塊可透過Broadcast / 定點傳輸實踐fully mesh<br>
+其實沒很難，封包處理好就好，只是LoRa在這種場域就比較適合，<br>
+辛苦一點也是值得的</p></div></div></article><article class="ac-post"><div><span class="ac-av" style="background:#e74c3c">T</span></div>
+<div class="ac-main"><div class="ac-head"><b>TGG <span class="ac-u">@Tygher</span></b> <span class="ac-date">2017-02-11 18:23</span></div>
+<div class="ac-body"><p>@LionRoar<br>
+我們是提山難救援的團隊<br>
+請問你們應該也不是用LoRaWAN吧?<br>
+另外網狀網路算法你們要自己另外寫嗎還是有現成的?<br>
+我們會自己寫一個，是否可以互相討論，一起用省一點時間之類。<br>
+另硬體似乎某些部分也能一起產製，節省經費? 畢竟硬體真的燒錢…<br>
+有點趕，若來不及回應沒關係，在此先謝謝您。</p></div></div></article><article class="ac-post"><div><span class="ac-av" style="background:#34495e">L</span></div>
+<div class="ac-main"><div class="ac-head"><b>Leon <span class="ac-u">@LionRoar</span></b> <span class="ac-date">2017-02-12 15:36</span></div>
+<div class="ac-body"><p>@Tygher:tiger:我也有看到你們的提案<br>
+我覺得初期是類似的，但是我們這畢竟還是在市區，所以未來是希望有機會能接上整個台北市在架設的LoRaWAN，這樣效能還是會好一些。:smile_cat::smile_cat: 但是你們在山區可能真的沒辦法。<br>
+我們前期要用的mesh network也是自己寫:earth_asia:，概念好像也差不多，應該是爬到類似的文吧哈哈，如果可以的話我們可以一起改進，現在好像比較少人這麼做，另外不知道我們的晶片一不一樣，可能要看一下因為我有買一些硬體在做了，如果之後統一的話也可以用同一份寫法。<br>
+謝謝你們的提議，一起加油看能不能一起獲選。:deciduous_tree: :deciduous_tree:</p></div></div></article></div>

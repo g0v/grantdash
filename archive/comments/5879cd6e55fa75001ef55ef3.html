@@ -1,0 +1,40 @@
+<div class="ac-wrap"><h3 class="ac-title">當年討論（7）</h3><p class="ac-note">以下為 discuss.grants.g0v.tw 的提案討論封存。<a href="https://discuss.grants.g0v.tw/t-122.html" target="_blank" rel="noopener">看完整討論串 ↗</a></p><article class="ac-post"><div><span class="ac-av" style="background:#34495e">T</span></div>
+<div class="ac-main"><div class="ac-head"><b>簡煒航 (Jian Weihang) <span class="ac-u">@tonytonyjan</span></b> <span class="ac-date">2017-01-14 09:24</span></div>
+<div class="ac-body"><p><a href="http://env.childgrowth.info/air/" rel="nofollow noopener">http://env.childgrowth.info/air/</a> ？</p></div></div></article><article class="ac-post"><div><span class="ac-av" style="background:#1abc9c">K</span></div>
+<div class="ac-main"><div class="ac-head"><b>@kiang</b> <span class="ac-date">2017-01-14 15:15</span></div>
+<div class="ac-body"><p>相關的還有 <a href="http://airmap.g0v.asper.tw/" rel="nofollow noopener">http://airmap.g0v.asper.tw/</a></p></div></div></article><article class="ac-post"><div><span class="ac-av" style="background:#e74c3c">A</span></div>
+<div class="ac-main"><div class="ac-head"><b>黃維嘉 <span class="ac-u">@aga3134</span></b> <span class="ac-date">2017-01-14 16:03</span></div>
+<div class="ac-body"><p>感謝大家分享的資訊~<br>
+g0v跟airbox的即時空汙地圖就是這個專案想法的發源地。</p>
+<p>我之前沒看過tony分享的網站。<br>
+網站的六角網格設計很漂亮，但一些資料的限制使它不適合拿來分析空汙源。例如：</p>
+<p>(1) 空間解析度不夠：環保署測站的數量太少，無法有效表示空汙的分佈狀況。在取樣不足的情況下使用內插顯示，容易產生誤導。</p>
+<p>(2) 時間解析度不夠：環保署測站一小時更新一次，以3m/s的輕風來看，一小時就可以跑10公里，足以從市區跑到郊區，無法有效定位。</p>
+<p>(3) 只疊合行政區邊界，沒有顯示地圖細節：空汙源位置比較可能從某種設施產生，如發電廠、工廠、道路等，疊合地圖細節可以讓人快速找出可疑設施，行政邊界無此功用。</p>
+<p>(4) 沒有長時間的統計資訊，所以無法以縮時巨觀的方式觀察一天之中什麼時候汙染最多、一年之中什麼時候汙染最重。</p>
+<p>(5)只能連續播放前24小時的空汙資料，無法隨選隨播。</p>
+<p>當然我不是說這個專案能夠解決所有問題，<br>
+但我會盡力讓空汙源分析變得更方便、更有效率。</p></div></div></article><article class="ac-post"><div><span class="ac-av" style="background:#9b59b6">S</span></div>
+<div class="ac-main"><div class="ac-head"><b>SW Kuan-Ta Chen <span class="ac-u">@SW_Kuan-Ta_Chen</span></b> <span class="ac-date">2017-01-20 23:40</span></div>
+<div class="ac-body"><p>can you compare your proposal with <a href="https://sites.google.com/site/need4goodair/home" rel="nofollow noopener">https://sites.google.com/site/need4goodair/home</a> ?  他們也是以抓出污染源為最終目的。</p></div></div></article><article class="ac-post"><div><span class="ac-av" style="background:#34495e">H</span></div>
+<div class="ac-main"><div class="ac-head"><b>Hsin-chan Chien <span class="ac-u">@hcchien</span></b> <span class="ac-date">2017-01-22 03:18</span></div>
+<div class="ac-body"><p>如果要知道污染源，應該還要比對空氣指紋。了解每個地方空氣的組成成分比較容易知道走向。而且除了方向之外，是否還要考慮地形？例如南投一直被認為應該是空污較少的地方，但經常因為地形而形成高 aqi 指數。</p>
+<p>另外，不同 airbox 跟其他測量值是不是可以合併計算，或是會有誤差問題？</p>
+<p>還有移動污染源怎麼併入計算？只看 google 交通流量統計？</p></div></div></article><article class="ac-post"><div><span class="ac-av" style="background:#e74c3c">A</span></div>
+<div class="ac-main"><div class="ac-head"><b>黃維嘉 <span class="ac-u">@aga3134</span></b> <span class="ac-date">2017-01-22 15:19</span></div>
+<div class="ac-body"><p>我本來是打算直接用LASS提供的資料來研究，但是試了他們查詢歷史資料的api，發現他們server不理我，才決定自幹的。<br>
+這專案本質上就是LASS專案的延續，LASS比較著重即時資料呈現，我想做的是則歷史資料分析。<br>
+大家最終目的都是希望台灣能有好空氣，之後一定會有機會合作的。</p></div></div></article><article class="ac-post"><div><span class="ac-av" style="background:#e74c3c">A</span></div>
+<div class="ac-main"><div class="ac-head"><b>黃維嘉 <span class="ac-u">@aga3134</span></b> <span class="ac-date">2017-01-22 15:50</span></div>
+<div class="ac-body"><p>目前我蒐集得到的資料是沒有空氣組成分析的，<br>
+要做的話可能就要跟LASS合作另一個硬體專案了。</p>
+<p>空汙擴散的方向最直接就是受風向影響，而風向則受地形影響很大，<br>
+所以我認為只要風向資料夠密集，就能間接看出地形的影響。<br>
+不過我現在蒐集的風向資料是氣象局的開放資料，全台有三百多個站，<br>
+這樣不知道夠不夠密集就是。</p>
+<p>目前我蒐集的空汙資料，airbox佔了8、9成，所以基本上可以說是以airbox資料在分析的。<br>
+至於其他測站的測量值跟airbox會不會有誤差問題，<br>
+以我在airbox即時空汙地圖看到的狀況是，<br>
+確實會有一點差距。</p>
+<p>移動汙染源的話，因為google交通流量也是即時資料，歷史資料好像也沒api可以抓，<br>
+所以我會拿交通部的交通資料庫來用 <a href="http://tisvcloud.freeway.gov.tw/history/" rel="nofollow noopener">http://tisvcloud.freeway.gov.tw/history/</a></p></div></div></article></div>

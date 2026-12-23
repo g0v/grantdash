@@ -1,0 +1,47 @@
+<div class="ac-wrap"><h3 class="ac-title">當年討論（4）</h3><p class="ac-note">以下為 discuss.grants.g0v.tw 的提案討論封存。<a href="https://discuss.grants.g0v.tw/t-436.html" target="_blank" rel="noopener">看完整討論串 ↗</a></p><article class="ac-post"><div><span class="ac-av" style="background:#e74c3c">H</span></div>
+<div class="ac-main"><div class="ac-head"><b>Hsin Hsiao <span class="ac-u">@Hsiao-a</span></b> <span class="ac-date">2017-07-17 15:14</span></div>
+<div class="ac-body"><p>很有意義的計畫！<br>
+因為美國公民科技社群也相當發達，這類國會動態觀測的科技應該頗成熟，不知道貴團隊有沒有研究過什麼開源模組可以再利用？</p>
+<p>另外 <a href="https://www.countable.us/" rel="nofollow noopener">Countable</a> 雖是營利組織但做得頗不錯可以參考看看！</p></div></div></article><article class="ac-post"><div><span class="ac-av" style="background:#9b59b6">H</span></div>
+<div class="ac-main"><div class="ac-head"><b>@hsuyachieh</b> <span class="ac-date">2017-07-18 04:28</span></div>
+<div class="ac-body"><p>有的，其實我們已經有調查過現在幾個有名的open congress API，幾乎都是daily update，像是<a href="https://www.govtrack.us/developers" rel="nofollow noopener">GovTrack</a>、<a href="https://sunlightlabs.github.io/congress/" rel="nofollow noopener">Sunlight Foundation</a>、<a href="https://projects.propublica.org/api-docs/congress-api/" rel="nofollow noopener">ProPublica</a>。這些都能很即時地提供動態觀測訊息。甚至其實美國政府這幾年也乾脆自己主動提供<a href="https://www.gpo.gov/fdsys/bulkdata" rel="nofollow noopener">這些資訊</a>。</p>
+<p>然而，這個專案最大的挑戰其實是historical data。上面提到的三個API，其中GovTrack跟Sunlight Foundation的服務已經確定要在這一兩個月停止了。而剩下的ProPublica，雖然目前看來會繼續maitain，但許多歷史資料都不齊全，法案部分只有近20年。</p>
+<p>一些知名的國會觀測網站像<a href="https://www.congress.gov" rel="nofollow noopener">congress.gov</a>，後台的資料來源都是從一個叫Thomas的系統來的。它應該可以算是目前最豐富的國會資料系統，但已經在去年關閉。而剛剛提到的GovTrack是目前還活著的Thomas archive（可是它也要關了…）。目前我們的工程師們正在全力把台灣相關的法案、投票紀錄等資料搜集下來。</p>
+<p>我們專案的規劃的確也有參考Countable的模式，在長程目標的公民參與部分，我們希望能夠可以提供一個非常直接、有效率平台讓使用者能夠直接從關注的法案、投票、議員等直接採取實際行動。屆時，我們將會積極扮演中間溝通橋樑的角色，讓台灣公民的聲音能確實傳遞到美國國會。</p>
+<p>但以現階段來說，我們會先期許台美國會觀測站能做到提供即時、正確以及完整的美國國會資訊，以及相關的趨勢/歷史分析。</p></div></div></article><article class="ac-post"><div><span class="ac-av" style="background:#3498db">T</span></div>
+<div class="ac-main"><div class="ac-head"><b>駱勁成 <span class="ac-u">@twly.tw</span></b> <span class="ac-date">2017-07-19 14:10</span></div>
+<div class="ac-body"><ol>
+<li>bills 是否考慮分為翻譯部分和群眾參與部分，讓翻譯歸翻譯，標籤歸標籤，也就可讓大家來下標籤和投票，例如 <a href="https://vote.ly.g0v.tw/vote/08-06-YS-19-019/" rel="nofollow noopener">立委投票指南某一表決</a>
+</li>
+<li>目前的資料是否有辦法找到 votes 裡相對應的 bills</li>
+<li>續上，有標籤及表決資料後，可整理每一位議員的立場，例如：<a href="https://vote.ly.g0v.tw/legislator/voter_sp/716/8/" rel="nofollow noopener">林郁方的表決立場</a>
+</li>
+<li>其中提到公開媒體曝光的新聞內容（NLP），可能需要先定義有哪些媒體，畢竟公開媒體數量太多</li>
+<li>開源軟體套件或開放授權文件部分可能需要再條列的更完整，並和以下兩部分再統一調整，讓內容趨近一致：</li>
+</ol>
+<ul>
+<li>你預計用什麼方式解決此問題？</li>
+<li>請說明計畫期中的工作里程碑與驗收給付標準</li>
+</ul>
+<p>已有雛型觀看很棒</p></div></div></article><article class="ac-post"><div><span class="ac-av" style="background:#9b59b6">H</span></div>
+<div class="ac-main"><div class="ac-head"><b>@hsuyachieh</b> <span class="ac-date">2017-07-23 07:44</span></div>
+<div class="ac-body"><blockquote>
+<p>bills 是否考慮分為翻譯部分和群眾參與部分，讓翻譯歸翻譯，標籤歸標籤，也就可讓大家來下標籤和投票，例如 立委投票指南某一表決</p>
+</blockquote>
+<p>中文化翻譯會由我們團隊相關領域背景（美國政治博士）的專業人士翻譯。標籤的話，我們原本沒想到這塊，但這會是一個很棒的群眾參與idea。目前我們規劃在各主要頁面下有留言區可供大家討論發表意見，但我也會把你提議的標籤跟投票和團隊討論。</p>
+<blockquote>
+<p>目前的資料是否有辦法找到 votes 裡相對應的 bills</p>
+</blockquote>
+<p>可以的，某個法案的相關投票記錄，這些資料都會呈現。</p>
+<blockquote>
+<p>續上，有標籤及表決資料後，可整理每一位議員的立場，例如：林郁方的表決立場</p>
+</blockquote>
+<p>這會是我們在議員頁面上的一個重要資料呈現。透過該議員的投票記錄，我們可以知道該議員的立場如何，甚至也可以比對該議員在台灣相關法案的投票上，是否有和所屬政黨出現不一樣的投票行為。</p>
+<blockquote>
+<p>其中提到公開媒體曝光的新聞內容（NLP），可能需要先定義有哪些媒體，畢竟公開媒體數量太多</p>
+</blockquote>
+<p>我們想過這個問題，公開媒體資訊的收集可以是一個很複雜的問題，因為你同時要處理媒體立場、政黨立場、議員立場三個維度。但考量專案的性質，我想像是「決定某個媒體的調性」這類問題不會是我們首要的目標。目前的做法會是選定一個媒體（像是New York Times他們有提供<a href="https://developer.nytimes.com/" rel="nofollow noopener">API</a>）去做分析，這樣至少媒體立場跟政黨立場的變數可以控制，因為通常一家媒體對某個政黨的立場是一致。</p>
+<blockquote>
+<p>開源軟體套件或開放授權文件部分可能需要再條列的更完整，並和以下兩部分再統一調整，讓內容趨近一致：</p>
+</blockquote>
+<p>「開源軟體套件或開放授權文件」那部分我們這幾天會再跟工程師討論確定最後的產出以及其授權，謝謝你注意到這部分的不足。針對另外兩個問題，其實在「你預計用什麼方式解決此問題」，我是把這個專案的短期、中期、長期目標都寫進去了。但是在「請說明計畫期中的工作里程碑與驗收給付標準」裡面，在實際地衡量目前專案的人力以及考量6個月的開發時間之後，其實大概只能完成這個專案的短期規劃。然而，短期規劃中的功能以及設計，已經是這整個網站最核心主要的內容了。所以我想這個可能是讓你覺得不一致的部分，特此說明。</p></div></div></article></div>

@@ -1,0 +1,13 @@
+.ac-wrap{margin-top:8px}
+.ac-title{font-size:18px;margin:12px 0 4px}
+.ac-note{color:#888;font-size:13px;margin:0 0 12px}
+.ac-post{display:flex;gap:12px;padding:12px 0;border-top:1px solid #eee}
+.ac-av{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:50%;color:#fff;font-weight:700}
+.ac-main{flex:1;min-width:0}
+.ac-head{margin-bottom:3px}.ac-u{color:#999;font-weight:400;font-size:13px}
+.ac-date{color:#aaa;font-size:12px;margin-left:6px}
+.ac-body{word-break:break-word;line-height:1.7}
+.ac-body img{max-width:100%;border-radius:6px}
+.ac-body blockquote{border-left:4px solid #ddd;margin:.5em 0;padding:.2em 1em;color:#666}
+.ac-body pre{background:#f6f8fa;padding:10px;border-radius:6px;overflow:auto}
+.archive-nocomment{color:#aaa}

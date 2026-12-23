@@ -1,0 +1,39 @@
+<div class="ac-wrap"><h3 class="ac-title">當年討論（4）</h3><p class="ac-note">以下為 discuss.grants.g0v.tw 的提案討論封存。<a href="https://discuss.grants.g0v.tw/t-472.html" target="_blank" rel="noopener">看完整討論串 ↗</a></p><article class="ac-post"><div><span class="ac-av" style="background:#1abc9c">B</span></div>
+<div class="ac-main"><div class="ac-head"><b>林雨蒼 <span class="ac-u">@billy3321</span></b> <span class="ac-date">2017-07-25 10:30</span></div>
+<div class="ac-body"><p>請問一下，這個專案有沒有可能因為學習的關係，導致提供了錯誤的法律諮詢建議，而使當事人的權益受損？一旦如此，這個專案有沒有相應的機制作為保險或是補償？</p>
+<p>再者，系統有可能建議訴訟策略嗎？比起免費律師諮詢，這個系統優勢在哪裡呢？謝謝。</p></div></div></article><article class="ac-post"><div><span class="ac-av" style="background:#9b59b6">G</span></div>
+<div class="ac-main"><div class="ac-head"><b>ggm <span class="ac-u">@godgunman</span></b> <span class="ac-date">2017-07-25 13:32</span></div>
+<div class="ac-body"><p>請問「120GPU 日」，是做出 pre-train 模型會花的時間？還是未來專案會使用的時間分攤？如果是，預計 120GPU 日 可以維持專案多久的使用時間？</p></div></div></article><article class="ac-post"><div><span class="ac-av" style="background:#9b59b6">G</span></div>
+<div class="ac-main"><div class="ac-head"><b>ggm <span class="ac-u">@godgunman</span></b> <span class="ac-date">2017-07-25 13:41</span></div>
+<div class="ac-body"><p>為什麼會選擇開發一個 Android App 裡面有交談介面，而不是已經有交談式介面（bot API）的如 Facebook Messenger 、Telegram、LINE 等平台？</p></div></div></article><article class="ac-post"><div><span class="ac-av" style="background:#34495e">A</span></div>
+<div class="ac-main"><div class="ac-head"><b>Legal Bot <span class="ac-u">@aibotdev</span></b> <span class="ac-date">2017-07-26 08:23</span></div>
+<div class="ac-body"><p>大家好，我們是Legal Bot的提案人，在此回覆大家的問題。</p>
+<p><em><strong>請問一下，這個專案有沒有可能因為學習的關係，導致提供了錯誤的法律諮詢建議，而使當事人的權益受損？一旦如此，這個專案有沒有相應的機制作為保險或是補償？</strong></em><br>
+有可能，但比起給出錯誤的法律建議，更可能的是給出不相關的回覆。我們目前沒有補償機制，之後(大約是周四)修改提案會考慮加入，主要為兩個軸向：</p>
+<ol>
+<li>我們預計採用GAN-based的模型，GAN是種小偷跟警察相互成長的概念，打算從警察方(discriminator)下手。</li>
+<li>在中期階段，除了回覆法條，希望能同時將法條翻譯為較易理解的白話文，有助使用者判斷建議的可靠性。</li>
+</ol>
+<p><em><strong>再者，系統有可能建議訴訟策略嗎？比起免費律師諮詢，這個系統優勢在哪裡呢？謝謝。</strong></em></p>
+<ol>
+<li>中期階段有打算自動產生訴狀。</li>
+<li>我們與義務律師是同道中人呀，目標是合作的！<br>
+兩者客群不同，義務律師資源有限，應優限用於弱勢或急需協助的受害者身上，我們的目標客群則為任何一名會碰到台灣法律問題的人們。<br>
+舉例來說，不小心出了個小車禍，除了撥打電話給保險業務員外，APP也能適時的找到相關的保險法條，並提供後續相對客觀的處理建議。(這個範例周四也會加入)</li>
+</ol>
+<p><em><strong>請問「120GPU 日」，是做出 pre-train 模型會花的時間？還是未來專案會使用的時間分攤？如果是，預計 120GPU 日 可以維持專案多久的使用時間？</strong></em></p>
+<ol>
+<li>120GPU日是做出legal bot全部時間。</li>
+<li>專案預計於交件後維持一年，如有申請到後續經費，壽命就++</li>
+<li>因為法條屬於變動不大的資料庫，一年內不需再重train模型，不用花錢買GPU。</li>
+<li>120GPU日的估算方式:</li>
+</ol>
+<ul>
+<li>根據經驗，GAN-based的模型用P100做訓練大約需要4天</li>
+<li>AWS只有前一代K80的GPU，估計會慢一倍，訓練一次約需8天</li>
+<li>開發階段(保含模型設計、演算法、最佳化等等): 預計需10次的完整訓練(其實很少喔!)</li>
+<li>Tuning階段: 保留5次的完整訓練</li>
+<li>總時數: (10+5) * 8 = 120 GPU日</li>
+</ul>
+<p><em><strong>為什麼會選擇開發一個 Android App 裡面有交談介面，而不是已經有交談式介面（bot API）的如 Facebook Messenger 、Telegram、LINE 等平台？</strong></em><br>
+非常有道理！經過反省，所以我們打算改成網頁版(周四會改)，感謝建議。</p></div></div></article></div>
