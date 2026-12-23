@@ -1,0 +1,633 @@
+/*
+ * Cross Styles for: Collection / Dashboard / Project / User
+ */
+
+.entities {
+  overflow: hidden;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: auto;
+  height: 100%;
+  .action-bar .timer span {
+    display: none;
+  }
+}
+
+a.entity:hover, a.entity:focus {
+  text-decoration: none;
+}
+.page-ctn.project.edition .body .container .cover {
+  border-bottom: 0;
+}
+.entity {
+  font-family: @primary-font;
+  background-color: @color-white;
+
+  position: relative;
+  float: left;
+  width: 300px;
+  height: 600px;
+  margin: 10px;
+
+  -moz-transition: all 0.1s ease-in-out;
+  -webkit-transition: all 0.1s ease-in-out;
+  -o-transition: all 0.1s ease-in-out;
+  transition: all 0.1s ease-in-out;
+
+  &:hover {
+  }
+
+  .progress {
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 2;
+    width: 100%;
+    height: 10px;
+    margin-bottom: 0;
+    box-shadow: none;
+    background-color: @color-dark;
+    box-shadow: 0px 1px 5px rgba(0,0,0,0.1) inset;
+
+    >div {
+      height: 20px;
+      background-color: @color-orange;
+      box-shadow: 1px 3px 2px rgba(255,255,255,0.25) inset;
+
+      position: absolute;
+      top: 0;
+      left: 0;
+    }
+  }
+
+  .cover {
+    width: 100%;
+    height: 180px;
+    overflow: hidden;
+    background: url(/images/static/logo-white.svg) center center no-repeat rgba(247, 181, 44, 0.3);
+    border-bottom: 8px solid @color-orange;
+
+    .item-letter {
+      color: @color-white;
+      font-family: @secondary-font;
+      font-size: @fsize-100;
+      text-align: center;
+      display: block;
+      padding: 20px;
+      color: rgba(0,0,0,0.5);
+      text-indent: -0.2em;
+      text-transform: uppercase;
+
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+    }
+  }
+
+  .switcher {
+    position: absolute;
+    top: 15px;
+    right: 10px;
+    z-index: 10;
+  }
+
+  .details {
+    padding: 15px;
+    height: auto;
+    height: 50%;
+    width: 100%;
+    overflow: hidden;
+
+    h2 {
+      font-family: @primary-font;
+      font-size: @fsize-17;
+      text-transform: none;
+      font-weight: bold;
+      margin: 0;
+    }
+
+    h3 {
+      font-family: @primary-font;
+      font-size: @fsize-15;
+      text-transform: none;
+      margin: 10px 0;
+    }
+
+    .description {
+      font-size: @fsize-15;
+      color: @color-black;
+      overflow: hidden;
+      max-height: @fsize-15 * 5.5;
+      padding: 0 5px;
+    }
+  }
+
+  &.project,
+  &.dashboard,
+  &.collection {
+    width: 300px;
+    height: 400px;
+    box-shadow: 0 3px 1px 0 rgba(0,0,0,0.3);
+    border-radius: 5px;
+    overflow: hidden;
+
+    .cover {
+
+      .item-letter {
+        padding: 0 20px 22px 20px;
+      }
+
+      .item-cover,
+      .item-letter {
+        background-size: cover;
+        background-position: center center;
+        background-repeat: none;
+        width: 100%;
+
+        height:auto;
+        height:100%;
+        color: rgba(0,0,0,0.5);
+
+        &:after {
+          content: "";
+          position:absolute;
+          width:100%;
+          height:auto;
+          height:100%;
+          top:0;
+          left:0;
+          background:rgba(0,0,0,0.6);
+          opacity: 0.1;
+
+          transition: all 0.5s;
+          -webkit-transition: all 0.5s;
+        }
+      }
+
+      .item-cover {
+      }
+    }
+
+    &:hover .item-cover:after,
+    &:hover .item-letter:after {
+      opacity:0;
+    }
+
+    .details {
+      max-height: inherit;
+      padding: 0;
+
+      >div {
+        background-color: #f2f2f2;
+        width: 100%;
+
+        -webkit-transition: background-color 0.5s;
+        transition: background-color 0.5s;
+
+        &:hover {
+          background-color: rgba(0,0,0,0.25);
+        }
+      }
+
+      h2, h3 {
+        color: @color-dark;
+        margin: 0;
+        padding: 5px;
+
+      }
+
+      h2 {
+        font-size: @fsize-14;
+      }
+
+      h3 {
+        padding: 0;
+      }
+    }
+
+    .contributors {
+      position: absolute;
+      bottom: 0;
+      width: 100%;
+      list-style: none;
+      padding: 5px 10px;
+      height: 40px;
+      margin: 0;
+      background-color: @color-blackC;
+
+      li {
+        float: left;
+        width: 30px;
+        height: 30px;
+
+        a {
+          display: inline-block;
+
+          img {
+            width: 30px;
+            height: 30px;
+            border: 1px solid #444;
+            border-radius: 50%;
+          }
+
+        }
+
+        &.contrib-plus{
+          a {
+            width: 30px;
+            height: 30px;
+            background-color: @color-blackB2;
+            border-radius: 50%;
+            padding: 6px 0;
+            text-align: center;
+            vertical-align: middle;
+            color: @color-whiteD;
+            font-size: @fsize-12;
+            text-decoration: none;
+
+            &:hover {
+              background-color: @color-whiteD;
+              color: @color-blackB2;
+            }
+          }
+        }
+      }
+
+    }
+
+  }
+
+  &.project,
+  &.dashboard,
+  &.collection {
+
+    .details {
+
+      >div {
+        top: 0;
+        height: 100%;
+        overflow: hidden;
+
+        h2 {
+          overflow: hidden;
+          font-size: @fsize-17;
+          line-height: 1.25em;
+        }
+
+        h3 {
+          padding: 5px;
+          position: absolute;
+          width: 100%;
+          bottom: 40px;
+          text-align: right;
+
+          a {
+            color: @color-dark;
+
+            &:hover {
+            }
+          }
+        }
+      }
+
+    }
+
+  }
+
+  &.project {
+    .action-bar {
+      display: none;
+      padding: 2px;
+      bottom: 0;
+      min-height: 20px;
+
+      a, span {
+        padding: 0 5px;
+      }
+
+      .fa {
+        padding-top: 1px;
+        font-size: 22px;
+      }
+
+    }
+
+    .contributors {
+      background-color: transparent;
+      text-align: right;
+
+      li {
+        float: none;
+        clear: both;
+        display: inline-block;
+      }
+    }
+
+  }
+
+  &.dashboard {
+
+    .cover {
+      background: url(../images/icon-white.svg) center center no-repeat;
+
+      &.list {
+        overflow: hidden;
+
+        div {
+          background-size: cover;
+          height: auto;
+          width: 100%;
+        }
+
+        &.grid-1 {
+          div { height: 100%; }
+        }
+
+        &.grid-2 {
+          div { height: 50%; }
+        }
+
+        &.grid-3 {
+          div { height: 34%; }
+        }
+
+        &.grid-4 {
+          div { height: 25%; }
+        }
+
+        .item-letter {
+          display: none;
+        }
+      }
+
+      .item-letter {
+        color: darken(@color-dashboard-card, 10%);
+      }
+    }
+
+    .details {
+
+      >div {
+        padding-top: 0;
+
+        h3 {
+          bottom: 25px;
+        }
+      }
+    }
+
+    .action-bar {
+      display: block;
+
+      .timer {
+        float: left;
+      }
+
+      span {
+        float: right;
+        border: none;
+      }
+    }
+  }
+
+  &.collection {
+
+    .cover {
+      background-color: @color-collection;
+
+      .item-letter {
+        color: darken(@color-collection, 10%);
+      }
+    }
+
+    .action-bar {
+      display: block;
+
+      .timer {
+        float: left;
+      }
+
+      span {
+        float: right;
+        border: none;
+      }
+    }
+  }
+
+  &.user {
+    width: 200px;
+    height: 200px;
+    border-top: 15px solid @color-user;
+
+    .cover {
+      background-color: @color-white;
+      min-width: 200px;
+      min-height: 100px;
+
+      .item-letter {
+        padding: 5px 0;
+        font-size: 0;
+        text-align: inherit;
+
+        .hexagon {
+          .getHexagon(70px);
+        }
+      }
+    }
+
+    .details {
+      max-height: 120px;
+      padding: 5px;
+      bottom: 0;
+
+      h2, h3, .description {
+        text-align: center;
+      }
+
+      .description {
+        max-height: 85px;
+      }
+    }
+
+  }
+
+}
+
+
+.page-ctn.dashboard {
+  .entities {
+    .project {
+
+      .details{
+
+        >div {
+
+          h2 {
+            height: 36px;
+            font-size: @fsize-17;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+            color: @color-black;
+          }
+
+          h3 {
+            display: none;
+          }
+
+          .description {
+            font-size: @fsize-12;
+          }
+        }
+
+      }
+
+      .contributors {
+        bottom: 36px;
+      }
+
+      .action-bar {
+        display: block;
+        padding: 5px 12px;
+
+        .timer {
+          float: left;
+        }
+
+        a {
+
+          &:nth-child(1) {
+            border: none;
+          }
+        }
+      }
+    }
+  }
+}
+
+.progress {
+  .brainstorming { width: 1%; }
+  .researching { width: 10%; }
+  .prototyping { width: 25%; }
+  .wireframing { width: 50%; }
+  .building { width: 75%; }
+  .releasing { width: 100%; }
+}
+
+@media (max-width: 415px) {
+
+  .page-ctn.dashboard {
+    .entities {
+
+      .project {
+
+        .details{
+
+          >div {
+
+            h2 {
+              font-size: @fsize-15;
+            }
+
+            .description {
+              font-size: @fsize-12;
+            }
+          }
+
+        }
+
+        .contributors {
+          bottom: 32px;
+          z-index: 9;
+
+          li {
+            width: 50px;
+            height: 50px;
+
+            img,
+            &.contrib-plus > a {
+              width: 50px;
+              height: 50px;
+            }
+
+            &.contrib-plus > a {
+              font-size: @fsize-20;
+              padding: 11px 0;
+            }
+          }
+
+          &.no-actions {
+            bottom: 32px;
+          }
+        }
+
+        .action-bar {
+          display: inline-block;
+          text-align: center;
+          padding: 0;
+
+          &.no-actions {
+            display: none;
+          }
+
+          .timer {
+            display: none;
+          }
+
+          .action-links {
+
+            a {
+              font-size: 20px;
+              padding: 10px;
+              display: inline-block;
+              border-left: 2px solid #4F5B67;
+              margin-left: -4px;
+
+              &:nth-child(1) {
+                border: none;
+                margin-left: 0;
+              }
+
+              &:hover, &:active {
+                text-decoration: none;
+                background-color: @color-whiteC;
+                color: @color-blackC;
+              }
+            }
+
+            /* one item */
+            a:nth-child(1):nth-last-child(1) {
+              width: 97%;
+            }
+
+            /* two items */
+            a:nth-child(1):nth-last-child(2),
+            a:nth-child(2):nth-last-child(1) {
+              width: 50%;
+            }
+
+            /* three items */
+            a:nth-child(1):nth-last-child(3),
+            a:nth-child(2):nth-last-child(2),
+            a:nth-child(3):nth-last-child(1) {
+              width: 33.3%;
+            }
+
+            /* four items */
+            a:nth-child(1):nth-last-child(4),
+            a:nth-child(2):nth-last-child(3),
+            a:nth-child(3):nth-last-child(2),
+            a:nth-child(4):nth-last-child(1) {
+              width: 25%;
+            }
+          }
+
+        }
+      }
+    }
+  }
+}
